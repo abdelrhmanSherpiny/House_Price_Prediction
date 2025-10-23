@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+torch
+scikit-learn
+joblib
+python-dotenv
+python-multipart
+numpy
+pandas
+matplotlib
+seaborn
